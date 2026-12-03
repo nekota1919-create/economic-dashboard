@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-03T03:14:08.888215+00:00",
+  "generated_at": "2026-12-03T16:12:34.894321+00:00",
   "events": [
+    {
+      "indicator": "us_jobless_claims",
+      "label": "米新規失業保険申請件数",
+      "country": "US",
+      "ff_title": "Unemployment Claims",
+      "impact": "Low",
+      "datetime_utc": "2026-12-03T13:30:00+00:00",
+      "datetime_jst": "2026-12-03T22:30:00+09:00",
+      "forecast": "192K",
+      "previous": "189K",
+      "actual_period": "2026-11-28",
+      "actual_first_release": "181K",
+      "actual_first_release_date": "2026-12-03",
+      "actual_latest": "181K",
+      "actual_latest_date": "2026-12-03",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-02",
+          "prev_close": 160.71,
+          "post_date": "2026-12-03",
+          "post_close": 160.81,
+          "change_pct": 0.062
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-02",
+          "prev_close": 7401.2598,
+          "post_date": "2026-12-03",
+          "post_close": 7397.2998,
+          "change_pct": -0.054
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-02",
+          "prev_close": 5.076,
+          "post_date": "2026-12-03",
+          "post_close": 5.08,
+          "change_pct": 0.079
+        }
+      },
+      "beat_forecast": false
+    },
     {
       "indicator": "jp_cpi",
       "label": "日CPI(全国消費者物価指数)",
