@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:51:51.617619+00:00",
+  "generated_at": "2026-12-04T10:35:07.682847+00:00",
   "events": [
     {
       "indicator": "us_jobless_claims",
@@ -49,7 +49,7 @@
           "prev_close": 5.076,
           "post_date": "2026-12-03",
           "post_close": 5.076,
-          "change_pct": -0.0
+          "change_pct": 0.0
         }
       },
       "beat_forecast": false
