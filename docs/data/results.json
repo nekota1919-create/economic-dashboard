@@ -1,6 +1,59 @@
 {
-  "generated_at": "2026-12-09T17:26:47.725942+00:00",
+  "generated_at": "2026-12-10T04:49:43.086636+00:00",
   "events": [
+    {
+      "indicator": "us_fomc",
+      "label": "FOMC政策金利(誘導目標レンジ上限)",
+      "country": "US",
+      "ff_title": "Federal Funds Rate",
+      "impact": "High",
+      "datetime_utc": "2026-12-09T19:00:00+00:00",
+      "datetime_jst": "2026-12-10T04:00:00+09:00",
+      "forecast": "4.25%",
+      "previous": "4.00%",
+      "actual_period": "2026-12-09",
+      "actual_first_release": "4%",
+      "actual_first_release_date": "2026-12-09",
+      "actual_latest": "4%",
+      "actual_latest_date": "2026-12-09",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-08",
+          "prev_close": 160.332,
+          "post_date": "2026-12-09",
+          "post_close": 160.734,
+          "change_pct": 0.251
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-08",
+          "prev_close": 60012.3281,
+          "post_date": "2026-12-09",
+          "post_close": 59354.9883,
+          "change_pct": -1.095
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-08",
+          "prev_close": 7257.0801,
+          "post_date": "2026-12-09",
+          "post_close": 7258.0698,
+          "change_pct": 0.014
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-08",
+          "prev_close": 5.004,
+          "post_date": "2026-12-09",
+          "post_close": 4.937,
+          "change_pct": -1.339
+        }
+      },
+      "beat_forecast": false
+    },
     {
       "indicator": "us_michigan_sentiment",
       "label": "米ミシガン大学消費者信頼感指数",
