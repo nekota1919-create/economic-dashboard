@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-10T09:17:55.838320+00:00",
+  "generated_at": "2026-12-10T18:59:48.539567+00:00",
   "events": [
+    {
+      "indicator": "us_cpi",
+      "label": "米CPI(消費者物価指数・前年比)",
+      "country": "US",
+      "ff_title": "CPI y/y",
+      "impact": "High",
+      "datetime_utc": "2026-12-10T13:30:00+00:00",
+      "datetime_jst": "2026-12-10T22:30:00+09:00",
+      "forecast": "3.7%",
+      "previous": "3.7%",
+      "actual_period": "2026-11-01",
+      "actual_first_release": "3.73%",
+      "actual_first_release_date": "2026-12-10",
+      "actual_latest": "3.73%",
+      "actual_latest_date": "2026-12-10",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-09",
+          "prev_close": 160.734,
+          "post_date": "2026-12-10",
+          "post_close": 161.542,
+          "change_pct": 0.503
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-09",
+          "prev_close": 7258.0698,
+          "post_date": "2026-12-10",
+          "post_close": 7074.9902,
+          "change_pct": -2.522
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-09",
+          "prev_close": 4.937,
+          "post_date": "2026-12-10",
+          "post_close": 4.921,
+          "change_pct": -0.324
+        }
+      },
+      "beat_forecast": true
+    },
+    {
+      "indicator": "us_jobless_claims",
+      "label": "米新規失業保険申請件数",
+      "country": "US",
+      "ff_title": "Unemployment Claims",
+      "impact": "Low",
+      "datetime_utc": "2026-12-10T13:30:00+00:00",
+      "datetime_jst": "2026-12-10T22:30:00+09:00",
+      "forecast": "192K",
+      "previous": "181K",
+      "actual_period": "2026-12-05",
+      "actual_first_release": "193K",
+      "actual_first_release_date": "2026-12-10",
+      "actual_latest": "193K",
+      "actual_latest_date": "2026-12-10",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-09",
+          "prev_close": 160.734,
+          "post_date": "2026-12-10",
+          "post_close": 161.542,
+          "change_pct": 0.503
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-09",
+          "prev_close": 7258.0698,
+          "post_date": "2026-12-10",
+          "post_close": 7074.9902,
+          "change_pct": -2.522
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-09",
+          "prev_close": 4.937,
+          "post_date": "2026-12-10",
+          "post_close": 4.921,
+          "change_pct": -0.324
+        }
+      },
+      "beat_forecast": true
+    },
     {
       "indicator": "us_fomc",
       "label": "FOMC政策金利(誘導目標レンジ上限)",
