@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:49:58.821500+00:00",
+  "generated_at": "2026-12-11T20:14:08.464891+00:00",
   "events": [
     {
       "indicator": "us_cpi",
@@ -117,11 +117,11 @@
       "datetime_jst": "2026-12-10T04:00:00+09:00",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "actual_period": "2026-12-09",
-      "actual_first_release": "4%",
-      "actual_first_release_date": "2026-12-09",
-      "actual_latest": "4%",
-      "actual_latest_date": "2026-12-09",
+      "actual_period": "2026-12-11",
+      "actual_first_release": "4.25%",
+      "actual_first_release_date": "2026-12-11",
+      "actual_latest": "4.25%",
+      "actual_latest_date": "2026-12-11",
       "was_revised": false,
       "data_note": null,
       "market_reaction": {
@@ -158,7 +158,7 @@
           "change_pct": -1.339
         }
       },
-      "beat_forecast": false
+      "beat_forecast": null
     },
     {
       "indicator": "us_michigan_sentiment",
