@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:59:48.539567+00:00",
+  "generated_at": "2026-12-11T06:53:43.618444+00:00",
   "events": [
     {
       "indicator": "us_cpi",
@@ -24,24 +24,32 @@
           "prev_date": "2026-12-09",
           "prev_close": 160.734,
           "post_date": "2026-12-10",
-          "post_close": 161.542,
-          "change_pct": 0.503
+          "post_close": 161.094,
+          "change_pct": 0.224
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-09",
+          "prev_close": 59354.9883,
+          "post_date": "2026-12-10",
+          "post_close": 59814.0391,
+          "change_pct": 0.773
         },
         "sp500": {
           "ticker": "^GSPC",
           "prev_date": "2026-12-09",
           "prev_close": 7258.0698,
           "post_date": "2026-12-10",
-          "post_close": 7074.9902,
-          "change_pct": -2.522
+          "post_close": 7046.5698,
+          "change_pct": -2.914
         },
         "us10y": {
           "ticker": "^TNX",
           "prev_date": "2026-12-09",
           "prev_close": 4.937,
           "post_date": "2026-12-10",
-          "post_close": 4.921,
-          "change_pct": -0.324
+          "post_close": 4.929,
+          "change_pct": -0.162
         }
       },
       "beat_forecast": true
@@ -69,24 +77,32 @@
           "prev_date": "2026-12-09",
           "prev_close": 160.734,
           "post_date": "2026-12-10",
-          "post_close": 161.542,
-          "change_pct": 0.503
+          "post_close": 161.094,
+          "change_pct": 0.224
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-09",
+          "prev_close": 59354.9883,
+          "post_date": "2026-12-10",
+          "post_close": 59814.0391,
+          "change_pct": 0.773
         },
         "sp500": {
           "ticker": "^GSPC",
           "prev_date": "2026-12-09",
           "prev_close": 7258.0698,
           "post_date": "2026-12-10",
-          "post_close": 7074.9902,
-          "change_pct": -2.522
+          "post_close": 7046.5698,
+          "change_pct": -2.914
         },
         "us10y": {
           "ticker": "^TNX",
           "prev_date": "2026-12-09",
           "prev_close": 4.937,
           "post_date": "2026-12-10",
-          "post_close": 4.921,
-          "change_pct": -0.324
+          "post_close": 4.929,
+          "change_pct": -0.162
         }
       },
       "beat_forecast": true
