@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:55:04.752534+00:00",
+  "generated_at": "2026-12-12T19:00:32.819729+00:00",
   "events": [
     {
       "indicator": "us_cpi",
@@ -117,11 +117,11 @@
       "datetime_jst": "2026-12-10T04:00:00+09:00",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "actual_period": "2026-12-11",
+      "actual_period": "2026-12-12",
       "actual_first_release": "4.25%",
-      "actual_first_release_date": "2026-12-11",
+      "actual_first_release_date": "2026-12-12",
       "actual_latest": "4.25%",
-      "actual_latest_date": "2026-12-11",
+      "actual_latest_date": "2026-12-12",
       "was_revised": false,
       "data_note": null,
       "market_reaction": {
