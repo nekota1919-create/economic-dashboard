@@ -1,6 +1,59 @@
 {
-  "generated_at": "2026-12-16T09:28:05.314475+00:00",
+  "generated_at": "2026-12-16T14:56:53.430113+00:00",
   "events": [
+    {
+      "indicator": "us_retail_sales",
+      "label": "米小売売上高(前月比)",
+      "country": "US",
+      "ff_title": "Retail Sales m/m",
+      "impact": "High",
+      "datetime_utc": "2026-12-16T13:30:00+00:00",
+      "datetime_jst": "2026-12-16T22:30:00+09:00",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "actual_period": "2026-11-01",
+      "actual_first_release": "0.01%",
+      "actual_first_release_date": "2026-12-16",
+      "actual_latest": "0.01%",
+      "actual_latest_date": "2026-12-16",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-15",
+          "prev_close": 161.762,
+          "post_date": "2026-12-16",
+          "post_close": 161.837,
+          "change_pct": 0.046
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-15",
+          "prev_close": 58198.2109,
+          "post_date": "2026-12-16",
+          "post_close": 58033.1094,
+          "change_pct": -0.284
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-15",
+          "prev_close": 6893.46,
+          "post_date": "2026-12-16",
+          "post_close": 6893.8599,
+          "change_pct": 0.006
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-15",
+          "prev_close": 4.839,
+          "post_date": "2026-12-16",
+          "post_close": 4.873,
+          "change_pct": 0.703
+        }
+      },
+      "beat_forecast": true
+    },
     {
       "indicator": "us_ppi",
       "label": "米PPI(生産者物価指数・前月比)",
@@ -31,17 +84,25 @@
           "ticker": "^N225",
           "prev_date": "2026-12-14",
           "prev_close": 58683.5586,
-          "post_date": "2026-12-16",
-          "post_close": 58033.1094,
-          "change_pct": -1.108
+          "post_date": "2026-12-15",
+          "post_close": 58198.2109,
+          "change_pct": -0.827
         },
         "sp500": {
           "ticker": "^GSPC",
           "prev_date": "2026-12-14",
           "prev_close": 6984.5801,
           "post_date": "2026-12-15",
-          "post_close": NaN,
-          "change_pct": NaN
+          "post_close": 6893.46,
+          "change_pct": -1.305
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-14",
+          "prev_close": 4.859,
+          "post_date": "2026-12-15",
+          "post_close": 4.839,
+          "change_pct": -0.412
         }
       },
       "beat_forecast": false
