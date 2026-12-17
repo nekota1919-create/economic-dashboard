@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:59:04.591328+00:00",
+  "generated_at": "2026-12-17T01:44:32.205942+00:00",
   "events": [
     {
       "indicator": "us_retail_sales",
@@ -24,8 +24,16 @@
           "prev_date": "2026-12-15",
           "prev_close": 161.762,
           "post_date": "2026-12-16",
-          "post_close": 162.22,
-          "change_pct": 0.283
+          "post_close": 161.793,
+          "change_pct": 0.019
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-15",
+          "prev_close": 58198.2109,
+          "post_date": "2026-12-17",
+          "post_close": 59140.9219,
+          "change_pct": 1.62
         },
         "sp500": {
           "ticker": "^GSPC",
