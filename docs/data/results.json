@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:44:32.205942+00:00",
+  "generated_at": "2026-12-17T10:38:35.942845+00:00",
   "events": [
     {
       "indicator": "us_retail_sales",
@@ -31,9 +31,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-15",
           "prev_close": 58198.2109,
-          "post_date": "2026-12-17",
-          "post_close": 59140.9219,
-          "change_pct": 1.62
+          "post_date": "2026-12-16",
+          "post_close": 58033.1094,
+          "change_pct": -0.284
         },
         "sp500": {
           "ticker": "^GSPC",
