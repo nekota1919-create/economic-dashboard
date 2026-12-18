@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-18T00:20:32.870410+00:00",
+  "generated_at": "2026-12-18T10:07:37.787466+00:00",
   "events": [
+    {
+      "indicator": "boj_rate",
+      "label": "日銀政策金利",
+      "country": "JP",
+      "ff_title": "BOJ Policy Rate",
+      "impact": "High",
+      "datetime_utc": "2026-12-18T02:53:00+00:00",
+      "datetime_jst": "2026-12-18T11:53:00+09:00",
+      "forecast": "<1.50%",
+      "previous": "<1.25%",
+      "actual_period": "2026-12-18",
+      "actual_first_release": "1.5%",
+      "actual_first_release_date": "2026-12-18",
+      "actual_latest": "1.5%",
+      "actual_latest_date": "2026-12-18",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-17",
+          "prev_close": 162.144,
+          "post_date": "2026-12-18",
+          "post_close": 161.508,
+          "change_pct": -0.392
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-17",
+          "prev_close": 59765.9609,
+          "post_date": "2026-12-18",
+          "post_close": 60482.3516,
+          "change_pct": 1.199
+        }
+      },
+      "beat_forecast": null
+    },
     {
       "indicator": "us_jobless_claims",
       "label": "米新規失業保険申請件数",
@@ -31,9 +68,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-16",
           "prev_close": 58033.1094,
-          "post_date": "2026-12-18",
-          "post_close": 60287.2383,
-          "change_pct": 3.884
+          "post_date": "2026-12-17",
+          "post_close": 59765.9609,
+          "change_pct": 2.986
         },
         "sp500": {
           "ticker": "^GSPC",
@@ -84,9 +121,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-16",
           "prev_close": 58033.1094,
-          "post_date": "2026-12-18",
-          "post_close": 60287.2383,
-          "change_pct": 3.884
+          "post_date": "2026-12-17",
+          "post_close": 59765.9609,
+          "change_pct": 2.986
         },
         "sp500": {
           "ticker": "^GSPC",
@@ -137,9 +174,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-16",
           "prev_close": 58033.1094,
-          "post_date": "2026-12-18",
-          "post_close": 60287.2383,
-          "change_pct": 3.884
+          "post_date": "2026-12-17",
+          "post_close": 59765.9609,
+          "change_pct": 2.986
         },
         "sp500": {
           "ticker": "^GSPC",
