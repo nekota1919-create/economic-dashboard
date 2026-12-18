@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-18T10:07:37.787466+00:00",
+  "generated_at": "2026-12-18T18:32:46.349754+00:00",
   "events": [
+    {
+      "indicator": "us_michigan_sentiment",
+      "label": "米ミシガン大学消費者信頼感指数",
+      "country": "US",
+      "ff_title": "Revised UoM Consumer Sentiment",
+      "impact": "Medium",
+      "datetime_utc": "2026-12-18T15:00:00+00:00",
+      "datetime_jst": "2026-12-19T00:00:00+09:00",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "actual_period": "2026-11-01",
+      "actual_first_release": "51.5",
+      "actual_first_release_date": "2026-11-20",
+      "actual_latest": "51.5",
+      "actual_latest_date": "2026-11-20",
+      "was_revised": false,
+      "data_note": null,
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-17",
+          "prev_close": 162.144,
+          "post_date": "2026-12-18",
+          "post_close": 161.579,
+          "change_pct": -0.348
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-17",
+          "prev_close": 7196.6001,
+          "post_date": "2026-12-18",
+          "post_close": 7295.7002,
+          "change_pct": 1.377
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-17",
+          "prev_close": 4.971,
+          "post_date": "2026-12-18",
+          "post_close": 4.981,
+          "change_pct": 0.201
+        }
+      },
+      "beat_forecast": false
+    },
     {
       "indicator": "boj_rate",
       "label": "日銀政策金利",
@@ -24,16 +69,24 @@
           "prev_date": "2026-12-17",
           "prev_close": 162.144,
           "post_date": "2026-12-18",
-          "post_close": 161.508,
-          "change_pct": -0.392
+          "post_close": 161.579,
+          "change_pct": -0.348
         },
-        "nikkei225": {
-          "ticker": "^N225",
+        "sp500": {
+          "ticker": "^GSPC",
           "prev_date": "2026-12-17",
-          "prev_close": 59765.9609,
+          "prev_close": 7196.6001,
           "post_date": "2026-12-18",
-          "post_close": 60482.3516,
-          "change_pct": 1.199
+          "post_close": 7295.7002,
+          "change_pct": 1.377
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-17",
+          "prev_close": 4.971,
+          "post_date": "2026-12-18",
+          "post_close": 4.981,
+          "change_pct": 0.201
         }
       },
       "beat_forecast": null
@@ -101,11 +154,11 @@
       "datetime_jst": "2026-12-17T22:15:00+09:00",
       "forecast": "2.90%",
       "previous": "2.65%",
-      "actual_period": "2026-12-17",
+      "actual_period": "2026-12-18",
       "actual_first_release": "2.5%",
-      "actual_first_release_date": "2026-12-17",
+      "actual_first_release_date": "2026-12-18",
       "actual_latest": "2.5%",
-      "actual_latest_date": "2026-12-17",
+      "actual_latest_date": "2026-12-18",
       "was_revised": false,
       "data_note": null,
       "market_reaction": {
@@ -154,11 +207,11 @@
       "datetime_jst": "2026-12-17T21:00:00+09:00",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "actual_period": "2026-12-15",
+      "actual_period": "2026-12-16",
       "actual_first_release": "3.99%",
-      "actual_first_release_date": "2026-12-17",
+      "actual_first_release_date": "2026-12-18",
       "actual_latest": "3.99%",
-      "actual_latest_date": "2026-12-17",
+      "actual_latest_date": "2026-12-18",
       "was_revised": false,
       "data_note": null,
       "market_reaction": {
