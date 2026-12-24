@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:15:35.271923+00:00",
+  "generated_at": "2026-12-24T10:59:56.292191+00:00",
   "events": [
     {
       "indicator": "us_pce",
@@ -31,9 +31,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-22",
           "prev_close": 61013.6016,
-          "post_date": "2026-12-24",
-          "post_close": 60487.2188,
-          "change_pct": -0.863
+          "post_date": "2026-12-23",
+          "post_close": 60196.6289,
+          "change_pct": -1.339
         },
         "sp500": {
           "ticker": "^GSPC",
@@ -84,9 +84,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-22",
           "prev_close": 61013.6016,
-          "post_date": "2026-12-24",
-          "post_close": 60487.2188,
-          "change_pct": -0.863
+          "post_date": "2026-12-23",
+          "post_close": 60196.6289,
+          "change_pct": -1.339
         },
         "sp500": {
           "ticker": "^GSPC",
@@ -137,9 +137,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-22",
           "prev_close": 61013.6016,
-          "post_date": "2026-12-24",
-          "post_close": 60487.2188,
-          "change_pct": -0.863
+          "post_date": "2026-12-23",
+          "post_close": 60196.6289,
+          "change_pct": -1.339
         },
         "sp500": {
           "ticker": "^GSPC",
