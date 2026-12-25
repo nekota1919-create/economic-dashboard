@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-24T19:44:08.204401+00:00",
+  "generated_at": "2026-12-25T01:10:51.635798+00:00",
   "events": [
+    {
+      "indicator": "jp_cpi",
+      "label": "日CPI(全国消費者物価指数)",
+      "country": "JP",
+      "ff_title": "Tokyo Core CPI y/y",
+      "impact": "Medium",
+      "datetime_utc": "2026-12-24T23:30:00+00:00",
+      "datetime_jst": "2026-12-25T08:30:00+09:00",
+      "forecast": "3.2%",
+      "previous": "2.9%",
+      "actual_first_release": null,
+      "actual_latest": null,
+      "was_revised": null,
+      "data_note": "e-Stat未連携のため実績値は未取得(今後対応予定)",
+      "market_reaction": {
+        "usdjpy": {
+          "ticker": "JPY=X",
+          "prev_date": "2026-12-23",
+          "prev_close": 161.609,
+          "post_date": "2026-12-24",
+          "post_close": 161.809,
+          "change_pct": 0.124
+        },
+        "nikkei225": {
+          "ticker": "^N225",
+          "prev_date": "2026-12-23",
+          "prev_close": 60196.6289,
+          "post_date": "2026-12-25",
+          "post_close": 60503.1211,
+          "change_pct": 0.509
+        },
+        "sp500": {
+          "ticker": "^GSPC",
+          "prev_date": "2026-12-23",
+          "prev_close": 7378.4399,
+          "post_date": "2026-12-24",
+          "post_close": 7430.9302,
+          "change_pct": 0.711
+        },
+        "us10y": {
+          "ticker": "^TNX",
+          "prev_date": "2026-12-23",
+          "prev_close": 5.028,
+          "post_date": "2026-12-24",
+          "post_close": 5.028,
+          "change_pct": 0.0
+        }
+      },
+      "beat_forecast": null
+    },
     {
       "indicator": "us_pce",
       "label": "米PCEコア物価指数(前月比)",
