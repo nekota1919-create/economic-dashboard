@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:10:51.635798+00:00",
+  "generated_at": "2026-12-25T11:11:04.120460+00:00",
   "events": [
     {
       "indicator": "jp_cpi",
@@ -28,9 +28,9 @@
           "ticker": "^N225",
           "prev_date": "2026-12-23",
           "prev_close": 60196.6289,
-          "post_date": "2026-12-25",
-          "post_close": 60503.1211,
-          "change_pct": 0.509
+          "post_date": "2026-12-24",
+          "post_close": 60615.3906,
+          "change_pct": 0.696
         },
         "sp500": {
           "ticker": "^GSPC",
