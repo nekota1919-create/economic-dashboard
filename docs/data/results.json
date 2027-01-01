@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:45:19.461031+00:00",
+  "generated_at": "2027-01-01T01:50:15.775224+00:00",
   "events": [
     {
       "indicator": "us_jobless_claims",
@@ -24,16 +24,16 @@
           "prev_date": "2026-12-30",
           "prev_close": 162.736,
           "post_date": "2026-12-31",
-          "post_close": 162.946,
-          "change_pct": 0.129
+          "post_close": 162.427,
+          "change_pct": -0.19
         },
         "sp500": {
           "ticker": "^GSPC",
           "prev_date": "2026-12-30",
           "prev_close": 7331.4399,
           "post_date": "2026-12-31",
-          "post_close": 7259.0098,
-          "change_pct": -0.988
+          "post_close": 7265.6099,
+          "change_pct": -0.898
         },
         "us10y": {
           "ticker": "^TNX",
